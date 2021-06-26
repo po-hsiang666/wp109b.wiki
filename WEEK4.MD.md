@@ -32,7 +32,7 @@ div > p {
 </html>
 ```
 
-Adjacent sibling combinator(+)（同層相鄰選取器）
+## Adjacent sibling combinator(+)（同層相鄰選取器）
 使用 + 區隔兩個元素，例如 p + div 表示在與 p 同一層關係的相鄰 div 元素才會套用(只能在 p 之後)
 ```HTML
 <!DOCTYPE html>
