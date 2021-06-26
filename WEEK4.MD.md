@@ -63,8 +63,8 @@ div > p {
 </html>
 ```
 
-## General Sibling Selector (~)
-一般兄弟關係 不用立即(只找後面不找前面)
+## General Sibling Selector (~) (同層全體選擇器）
+一般兄弟關係 不用立即(只找後面不找前面),使用 ~ 區隔兩個元素，例如 div ~ h1 表示在與 div 同一層關係的 h1 元素全部都會套用(只能在 div 之後)
 ```HTML
 <!DOCTYPE html>
 <html>
