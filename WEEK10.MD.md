@@ -9,4 +9,17 @@
 <P>繼承：利用舊的類別建立出新的類別，舊類別稱為『父類別』，新的類別則稱為『子類別』。</P>
 <P>多型：多行也稱為『同名異式』，簡單來說就是使用同一個介面，在不同的條件下執行不同的動作。</P>
 ```
+## 物件基本概念：JavaScript 的物件導向
+JavaScript 雖然是物件導向程式語言，不過它與其他物件導向程式 (例如 C++、Java) 有很大的差別。因為 JavaScript 沒有真正的類別 (class) ! JavaScript 是以原型 (prototype-based) 為基礎的物鍵導向，用函數來當作類別 (class) 的建構子 (Constructor)，稱為建構子函數，用複製建構子函數的方式來模擬繼承。
+'''jv
+function Person(name, age) {    //建構子函式建立類別
+  this.neme = name;
+  this.age = age;
+}
+Person.prototype.showInfo = function() {    //定義 Person 共享的 showInfo 方法
+  return '(' + this.name + ', ' + this.age + ')';
+};
+var girl = new Person('eileen', '18');    //物件實體
+console.log(girl)
+```
 
