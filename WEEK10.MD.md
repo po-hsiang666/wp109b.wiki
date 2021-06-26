@@ -23,3 +23,4 @@ var girl = new Person('eileen', '18');    //物件實體
 console.log(girl)
 ```
 
+from:https://www.runoob.com/
