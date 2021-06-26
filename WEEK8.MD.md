@@ -16,7 +16,7 @@ for(i of a)
 /* 1,3,5,7,9 */
 ```
 ## 字串操作
-```HTML
+```js
 var a=[],d
 
 a.substr(b,c) /* 傳回a[b]~a[b+c]，即自b起，傳回c個 */
