@@ -9,3 +9,4 @@ Welcome to the wp109b wiki!
 * [WEEK8](WEEK8.MD)
 * [WEEK9](WEEK9.MD)
 * [WEEK10](WEEK10.MD)
+* [WEEK12](WEEK12.MD)
