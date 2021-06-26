@@ -19,5 +19,4 @@
 
 超連結=> <a>標籤定義的超連結。該 href屬性指定連結轉到的頁面的URL：<a href="https://www.w3schools.com">Visit W3Schools</a>
 
-<img src="img_girl.jpg">可以鑲入照片
 ```
