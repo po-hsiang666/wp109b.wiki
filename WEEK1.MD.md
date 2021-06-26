@@ -7,7 +7,7 @@
 
 文本屬性：斜體、 粗體、等寬字型Monospace。
 
-至少有<P> </P>跟HTML才能算上HTML網頁
+至少有P /P跟HTML才能算上HTML網頁
 
 水平線：
 
