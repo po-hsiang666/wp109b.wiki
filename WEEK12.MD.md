@@ -25,3 +25,20 @@ x.innerHTML = "Browser inner window width: " + w + ", height: " + h + ".";
 </body>
 </html>
 ```
+## JavaScript Window Screen
+Window Screen Width
+```js
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = 
+"Screen width is " + screen.width;
+</script>
+
+</body>
+</html>
+```
