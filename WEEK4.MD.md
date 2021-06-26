@@ -93,3 +93,35 @@ div ~ p {
 </body>
 </html>
 ```
+
+## CSS overflow 属性
+visible:默认值。内容不会被修剪，会呈现在元素框之外。
+```HTML
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div {
+  background-color: #eee;
+  width: 200px;
+  height: 50px;
+  border: 1px dotted black;
+  overflow: visible;
+}
+</style>
+</head>
+<body>
+
+<h2>CSS Overflow</h2>
+<p>By default, the overflow is visible, meaning that it is not clipped and it renders outside the element's box:</p>
+
+<div>You can use the overflow property when you want to have better control of the layout. The overflow property specifies what happens if content overflows an element's box.</div>
+
+</body>
+</html>
+```
+hidden:内容会被修剪，并且其余内容是不可见的。
+scroll:内容会被修剪，但是浏览器会显示滚动条以便查看其余的内容。
+auto:如果内容被修剪，则浏览器会显示滚动条以便查看其余的内容。
+inherit:规定应该从父元素继承 overflow 属性的值。
+```HTML
