@@ -2,6 +2,9 @@
 ## Anonymous function
 把function放到add變數中
 ```HTML
+<!DOCTYPE html>
+<html>
+<head>
 let add=function(a,b)
 return a+b;
 ```
@@ -17,6 +20,9 @@ The basic type is changed in the function, it is useless.
 
 The object type has been changed to be useful in the function.
 ```HTML
+<!DOCTYPE html>
+<html>
+<head>
 function modify(num, array) {
   num = num + 1;
   array[0] = array[0] + 1;    }
