@@ -19,8 +19,8 @@
 
 超連結=> <a>標籤定義的超連結。該 href屬性指定連結轉到的頁面的URL：<a href="https://www.w3schools.com">Visit W3Schools</a>
 
-```
 ## HTML Styles
+```HTML 
 HTMLstyle屬性用於向元素添加樣式，例如顏色，字體，大小等
 
 <body style="background-color:powderblue;">改變背景
