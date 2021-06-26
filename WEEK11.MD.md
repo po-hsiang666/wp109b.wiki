@@ -18,5 +18,5 @@ new Date(year, month[, date[, hours[, minutes[, seconds[, milliseconds]]]]]);
 ```
 用法:
 ```js
-
+var birthday = new Date(1995, 11, 17, 23, 30, 15);
 ```
