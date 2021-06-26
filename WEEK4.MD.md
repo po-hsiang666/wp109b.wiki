@@ -1,6 +1,8 @@
-#第四周筆記
+# 第四周筆記
 
-##Overflow
+## CSS Overflow
+CSS Overflow 屬性用來定義元素超過某個範圍的時候該如何呈現，例如圖片超過預設區域的大小、文字長度超出原本的範圍等，這時候你可以透過 CSS overflow 屬性來制定該區塊是否顯示 scrollbar（卷軸）或者是否要隱藏該元素。
+
 ```HTML
 <!DOCTYPE html>
 <html>
