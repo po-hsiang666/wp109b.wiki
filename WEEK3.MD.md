@@ -68,6 +68,8 @@ a:hover
 ```
 
 ## 文字與字體
+小心個平台之間的字型不一樣
+<!DOCTYPE html>
 ```HTML 
 <!DOCTYPE html>
 <html>
