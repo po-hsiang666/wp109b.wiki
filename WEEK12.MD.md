@@ -42,3 +42,35 @@ document.getElementById("demo").innerHTML =
 </body>
 </html>
 ```
+Window Screen Height
+```js
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = 
+"Screen height is " + screen.height;
+</script>
+
+</body>
+</html>
+```
+Window Screen Available Width
+```js
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = 
+"Available screen width is " + screen.availWidth;
+</script>
+
+</body>
+</html>
+```
