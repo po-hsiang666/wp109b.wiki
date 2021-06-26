@@ -1,6 +1,5 @@
 # JS
-## Time
-建立特定時間點的 Date 物件 - 傳入一個數字 (Timestamp)
+## Time 建立特定時間點的 Date 物件 - 傳入一個數字 (Timestamp)
 語法：
 
 ```js
