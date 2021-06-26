@@ -19,3 +19,14 @@ console.log("n=", n, " a=", a);
 ```HTML
 n= 3  a= [ 4, 2, 1 ]
 ```
+
+## 字典
+```js
+var dic = {'蘋果' : 'apple','糖果' : 'candy'}
+
+console.log(dic.蘋果)
+
+console.log(dic['糖果'])
+```
+## deno.args()
+將字串以" "為斷點，放入陣列
