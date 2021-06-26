@@ -15,3 +15,7 @@ modify(n, a);
 
 console.log("n=", n, " a=", a);
 ```
+結果:
+```HTML
+n= 3  a= [ 4, 2, 1 ]
+```
