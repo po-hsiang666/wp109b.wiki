@@ -32,3 +32,19 @@ p,li,h1 {
   color: red;
 }
 ```
+
+## 選擇器不同的類型
+選擇器有很多種類。到目前為止，我們只看到了元素選擇器（element selector），它選取了指定 HTML 檔案下的所有選定元素。不過，我們還有更多選擇器。以下有一些常見類型：
+
+
+元素選擇器，有時也稱作標籤或類型選擇器（Element selector、tag or type selector):指定所有 HTML 元素中的特定元素
+```HTML 
+p
+選取 <p>
+
+```
+D 選擇器（ID selector）:指定頁面上的特定 ID 元素（單一 HTML 頁面中，每個 ID 只能綁定一個元素）
+```HTML 
+#my-id
+控制 <p id="my-id"> 或 <a id="my-id">
+```
