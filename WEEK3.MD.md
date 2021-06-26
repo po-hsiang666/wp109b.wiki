@@ -22,3 +22,13 @@ p {
   border: 1px solid black;
 }
 ```
+
+## 選擇多個元素
+你可以選擇數種元素（elements）並同時用在同一個 rule set 上。可以用逗號（,）包含數個選擇器，如：
+
+
+```HTML 
+p,li,h1 {
+  color: red;
+}
+```
