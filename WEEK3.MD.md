@@ -43,8 +43,15 @@ p
 選取 <p>
 
 ```
+
 D 選擇器（ID selector）:指定頁面上的特定 ID 元素（單一 HTML 頁面中，每個 ID 只能綁定一個元素）
 ```HTML 
 #my-id
 控制 <p id="my-id"> 或 <a id="my-id">
+```
+
+Class 選擇器（Class selector）:指定頁面上的特定 class 元素（單一 HTML 頁面中，class 屬性可以被多個元素使用）
+```HTML 
+.my-class
+控制 <p class="my-class"> 與 <a class="my-class">
 ```
