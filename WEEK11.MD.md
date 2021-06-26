@@ -40,3 +40,4 @@ var d2 = new Date(2016, 1, 1);
 var same = d1.getTime() === d2.getTime();    // true
 var notSame = d1.getTime() !== d2.getTime(); // false
 ```
+from:https://www.fooish.com/javascript/date/
