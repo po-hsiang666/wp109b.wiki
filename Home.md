@@ -12,4 +12,4 @@ Welcome to the wp109b wiki!
 * [WEEK11](WEEK11.MD)
 * [WEEK12](WEEK12.MD)
 * [WEEK14](WEEK14.MD)
-* [期末考](期末考.MD)
+
