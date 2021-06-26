@@ -6,7 +6,7 @@
 ```js
 new Date(milliseconds);
 ```
-
+用法:
 ```js
 // Sat Dec 10 2016 17:16:06 GMT+0800 (CST)
 var date = new Date(1481361366000);
