@@ -41,10 +41,9 @@ p,li,h1 {
 ```HTML 
 p
 選取 <p>
-
 ```
 
-D 選擇器（ID selector）:指定頁面上的特定 ID 元素（單一 HTML 頁面中，每個 ID 只能綁定一個元素）
+ID 選擇器（ID selector）:指定頁面上的特定 ID 元素（單一 HTML 頁面中，每個 ID 只能綁定一個元素）
 ```HTML 
 #my-id
 控制 <p id="my-id"> 或 <a id="my-id">
@@ -55,3 +54,16 @@ Class 選擇器（Class selector）:指定頁面上的特定 class 元素（單�
 .my-class
 控制 <p class="my-class"> 與 <a class="my-class">
 ```
+
+屬性選擇器（Attribute selector）:指定頁面上的特定屬性元素
+```HTML 
+img[src]
+控制 <img src="myimage.png"> 但不控制 <img>
+```
+
+虛擬 class 選擇器（Pseudo-class selector）:在特定的情況下，指定頁面的元素，例如懸停時。
+```HTML 
+a:hover
+控制 <a>, 但只有在滑鼠游標停留在連結上時.
+```
+
