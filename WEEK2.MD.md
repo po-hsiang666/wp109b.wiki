@@ -33,3 +33,25 @@ HTMLstyle屬性用於向元素添加樣式，例如顏色，字體，大小等
 
 <p style="text-align:center;">Centered paragraph.</p>水平對齊
 ```
+##HTML Text Formatting
+```HTML 
+<b> - 粗體
+
+<strong> -重要文字
+
+<i> -斜體文字
+
+<em> -強調文字
+
+<mark> -標記文字
+
+<small> -較小的文字
+
+<del> -刪除的文字
+
+<ins> -插入文字
+
+<sub> -下標文字
+
+<sup> -上標文字
+```
